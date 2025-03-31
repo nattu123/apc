@@ -120,7 +120,7 @@ int main(int argc, char *argv[])
         {
             head1->data = -1 * head1->data;
             head2->data = -1 * head2->data;
-            if (grater_list(head1, head2) == LIST2)
+            if (compare_lists(head1, head2) == LIST2)
             {
                 swap(&head1, &tail1, &head2, &tail2);
                 sub_ele(&head1, &head2, &head3, &tail1, &tail2, &tail3);
@@ -155,7 +155,7 @@ int main(int argc, char *argv[])
         }
         else
         {
-            if (grater_list(head1, head2) == LIST2)
+            if (compare_lists(head1, head2) == LIST2)
             {
                 swap(&head1, &tail1, &head2, &tail2);
                 sub_ele(&head1, &head2, &head3, &tail1, &tail2, &tail3);
