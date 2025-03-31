@@ -30,7 +30,7 @@ void multi(Dlist**head1,Dlist**tail1,Dlist**head2,Dlist**tail2,Dlist**head3,Dlis
          dl_insert_first(&res1h,&res1t,carry); //if carry is present insert at first
          carry=0;  
         }
-        add_divide(&res1h,&res2h,&res3h,&res1t,&res2t,&res3t);//perform addition
+        add_ele(&res1h,&res2h,&res3h,&res1t,&res2t,&res3t);//perform addition
         temp2=temp2->prev;//temp2 traverse to previous
         add++;//increment the pointer
         temp1=*tail1;
