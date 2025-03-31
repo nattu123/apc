@@ -13,6 +13,8 @@ void swap(Dlist **head1, Dlist **tail1, Dlist **head2, Dlist **tail2)
     *tail1 = *tail2;
     *tail2 = temp;
 }
+
+
 // int sub_ele(Dlist **head1, Dlist **head2, Dlist **head3, Dlist **tail1, Dlist **tail2, Dlist **tail3)
 // {
 //     int n = 0, b = 0;
@@ -88,6 +90,7 @@ void swap(Dlist **head1, Dlist **tail1, Dlist **head2, Dlist **tail2)
 //     }
 //     return 0;
 // }
+
 
 int sub_ele(Dlist **head1, Dlist **head2, Dlist **headR, Dlist **tail1, Dlist **tail2, Dlist **tailR)
 {
