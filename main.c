@@ -58,7 +58,7 @@ int main(int argc, char *argv[])
         else if (head1->data < 0)
         {
             head1->data = -1 * head1->data;
-            if (grater_list(head1, head2) == LIST2)
+            if (compare_lists(head1, head2) == LIST2)
             {
                 //-99 + 9999
                 swap(&head1, &tail1, &head2, &tail2);
@@ -80,7 +80,7 @@ int main(int argc, char *argv[])
         else if (head2->data < 0)
         {
             head2->data = -1 * head2->data;
-            if (grater_list(head1, head2) == LIST2)
+            if (compare_lists(head1, head2) == LIST2)
             {
                 // 99 + -9999
                 swap(&head1, &tail1, &head2, &tail2);

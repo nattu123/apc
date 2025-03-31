@@ -400,25 +400,25 @@ int compare_lists(Dlist *head1, Dlist *head2) {
 
     // Case 1: If length of list1 is smaller than list2
     if (length1 < length2) {
-        return 0;  // List 1 is smaller than List 2
+        return LIST2;  // List 1 is smaller than List 2
     }
 
     // Case 2: If lengths are equal, compare element by element
     if (length1 == length2) {
         while (head1 != NULL && head2 != NULL) {
             if (head1->data != head2->data) {
-                return (head1->data > head2->data) ? 2 : 3;
+                return (head1->data > head2->data) ? LIST1 : LIST2;
             }
             head1 = head1->next;
             head2 = head2->next;
         }
 
         // If all nodes are equal
-        return 1;  // Lists are equal
+        return LIST1;  // Lists are equal
     }
 
     // Case 3: If length of list1 is greater than list2
-    return 2;  // List 1 is greater than List 2
+    return LIST1;  // List 1 is greater than List 2
 }
 
 int calculate_length(Dlist *head2)
