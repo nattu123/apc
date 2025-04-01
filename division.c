@@ -22,7 +22,8 @@ void divide_ele(Dlist **head1, Dlist **tail1, Dlist **head2, Dlist **tail2, Dlis
         remove_leading_zeros(&resh, &rest);
 
 
-        if (resh == NULL || compare_lists(resh, *head2) == 0 || compare_lists(resh, *head2) == 3) {//if list1 is less than list2 add zeros after the quotient if the quotient is non zero
+        if (resh == NULL || compare_lists(resh, *head2) == LIST2 || compare_lists(resh, *head2) == LIST2)
+        {//if list1 is less than list2 add zeros after the quotient if the quotient is non zero
             if (flag) 
             {
                 insert_at_last(&result_head, &result_tail, 0);
@@ -30,7 +31,7 @@ void divide_ele(Dlist **head1, Dlist **tail1, Dlist **head2, Dlist **tail2, Dlis
             continue;
         }
 
-        while (compare_lists(resh, *head2) == 1 || compare_lists(resh, *head2) == 2) {//if list1 is greater than or equal to list2
+        while (compare_lists(resh, *head2) == LIST1 || compare_lists(resh, *head2) == LIST1) {//if list1 is greater than or equal to list2
             Dlist *subh = NULL;  
             Dlist *subt = NULL; 
 
