@@ -14,7 +14,8 @@ void divide_ele(Dlist **head1, Dlist **tail1, Dlist **head2, Dlist **tail2, Dlis
     int quotient = 0;               
     int flag = 0;                   
 
-    while (temp1 != NULL) {//traverse till temp will be null
+    while (temp1 != NULL) 
+    {//traverse till temp will be null
     
         insert_at_last(&resh, &rest, temp1->data);
         temp1 = temp1->next;// update temp
